@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pagina Web Juan Cuellar</title>
+    <link rel="icon" type="img/x-icon" href="./img/icon.png" />
+    <link rel="stylesheet" href="./css/styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+    <div id="promos">
+        <p> 💻 Pagina Web con Diseño Responsivo </p>
+    </div>
+
+    <header>
+        <button id="menu-icon">
+            <i class="fa-solid fa-bars"></i>
+        </button>
+        <div id="container-title">
+            <img src="./img/jc.png" alt="icon">
+            <h1> Web Juan Cuellar</h1>
+        </div>
+
+        <nav class="listsections">
+            <button class="close-btn">&times;</button>
+            <ul>
+                <li><a href="#sobremi"><i class="fa-solid fa-user"></i> <span>Sobre mí</span></a></li>
+                <li><a href="#sectionNumbers"><i class="fa-solid fa-code"></i><span>Proyectos</span></a></li>
+                <li><a href="#interesesper"><i class="fa-solid fa-gamepad"></i> <span>Intereses Personales</span></a>
+                </li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="sobremi">
+            <div class="sobremi-imagen">
+                <img src="./img/pf2.jpg" alt="Foto de Juan Cuéllar 1" class="active">
+                <img src="./img/pf1.jpg" alt="Foto de Juan Cuéllar 2">
+                <button class="sobremi-arrow left">&#10094;</button>
+                <button class="sobremi-arrow right">&#10095;</button>
+            </div>
+            <div class="sobremi-texto">
+                <h1>Sobre mí</h1>
+                <p>
+                    Soy <strong>Juan Cuéllar</strong>, un estudiante curioso y creativo al que le apasiona la
+                    tecnología,
+                    los videojuegos y aprender cosas nuevas. Siempre busco mejorar cada día, explorar diferentes áreas
+                    digitales y encontrar formas de aplicar la innovación a la vida real.
+                    <br><br>
+                    En mi tiempo libre disfruto descubrir nuevos mundos en los videojuegos 🎮, experimentar con
+                    proyectos
+                    de programación 💻 y plantearme metas 🚀 que me motiven a crecer personal y profesionalmente.
+                    <br><br>
+                    Este espacio refleja mis intereses y aspiraciones, con la idea de compartir quién soy y hacia dónde
+                    quiero llegar.
+                </p>
+            </div>
+        </section>
+
+        <section id="interesesper">
+            <button class="arrow left" onclick="prevSlide()">&#10094;</button>
+            <div class="slider">
+                <article class="box-news active" id="articleB">
+                    <div class="titulobox">
+                        <h2>Programación y Creación de Proyectos</h2>
+                    </div>
+                    <div class="description">
+                        <p>
+                            "Desde que descubrí la programación, me atrapó la idea de poder dar vida a mis ideas a
+                            través del código. Disfruto mucho crear proyectos que no solo funcionen, sino que también
+                            representen un reto personal y me permitan mejorar mis habilidades. Me gusta experimentar
+                            con nuevas herramientas, buscar soluciones creativas y aprender en el camino, porque cada
+                            proyecto es una oportunidad para crecer."
+                        </p>
+                    </div>
+                    <div class="imageb" id="imgB1"></div>
+                </article>
+
+                <article class="box-news" id="articleC">
+                    <div class="titulobox">
+                        <h2>GAMES</h2>
+                    </div>
+                    <div class="description">
+                        <p>
+                            Los videojuegos siempre han sido más que un pasatiempo para mí, representan un espacio donde
+                            puedo desconectarme y, al mismo tiempo, aprender. Me inspiran la forma en que combinan arte,
+                            música, narrativa y tecnología para crear experiencias únicas. Además, me han enseñado a
+                            trabajar en equipo, a ser persistente y a disfrutar de los desafíos, cualidades que también
+                            aplico en mi vida diaria y en mis proyectos personales."
+                        </p>
+                    </div>
+                    <div class="imageb" id="imgB2"></div>
+                </article>
+
+                <!-- <article class="box-news" id="articleD">
+                    <div class="titulobox">
+                        <h2>Interés 3</h2>
+                    </div>
+                    <div class="description">
+                        <p>
+                            Lorem ipsum dolor sit amet consectetur adipisicing elit. Quae fugiat culpa cum? Unde amet
+                            nesciunt iste sint nisi est sapiente minima possimus omnis quam distinctio qui dignissimos
+                            ipsa, culpa ad!
+                        </p>
+                    </div>
+                    <div class="imageb" id="imgB3"></div>
+                </article>
+                !-->
+            </div>
+            <button class="arrow right" onclick="nextSlide()">&#10095;</button>
+        </section>
+
+        <section id="sectionNumbers">
+            <article class="project-circle">
+                <div class="circle-gallery">
+                    <img src="./img/p1.jpg" alt="Imagen 1 del Proyecto 1" class="active">
+                    <img src="./img/p2.jpg" alt="Imagen 2 del Proyecto 1">
+                    <img src="./img/p3.jpg" alt="Imagen 3 del Proyecto 1">
+                    <img src="./img/p4.jpg" alt="Imagen 4 del Proyecto 1">
+                    <button class="gallery-arrow left">&#10094;</button>
+                    <button class="gallery-arrow right">&#10095;</button>
+                </div>
+                <div class="project-label">Red Comunitaria</div>
+            </article>
+
+            <article class="project-circle">
+                <div class="circle-gallery">
+                    <img src="./img/c1.jpg" alt="Imagen 1 del Proyecto 2" class="active">
+                    <img src="./img/c2.jpg" alt="Imagen 2 del Proyecto 2">
+                    <img src="./img/c3.jpeg" alt="Imagen 3 del Proyecto 2">
+                    <img src="./img/c4.jpg" alt="Imagen 4 del Proyecto 2">
+                    <button class="gallery-arrow left">&#10094;</button>
+                    <button class="gallery-arrow right">&#10095;</button>
+                </div>
+                <div class="project-label">Concurso Robotica</div>
+            </article>
+
+            <article class="project-circle">
+                <div class="circle-gallery">
+                    <img src="./img/r1.jpg" alt="Imagen 1 del Proyecto 3" class="active">
+                    <img src="./img/r2.jpg" alt="Imagen 2 del Proyecto 3">
+                    <img src="./img/r4.jpg" alt="Imagen 3 del Proyecto 3">
+                    <button class="gallery-arrow left">&#10094;</button>
+                    <button class="gallery-arrow right">&#10095;</button>
+                </div>
+                <div class="project-label">Instalacion de redes</div>
+            </article>
+
+            <article class="project-circle">
+                <div class="circle-gallery">
+                    <img src="./img/16.jpg" alt="Imagen 1 del Proyecto 4" class="active">
+                    <img src="./img/15.jpg" alt="Imagen 2 del Proyecto 4">
+                    <img src="./img/12.jpg" alt="Imagen 2 del Proyecto 4">
+                    <img src="./img/13.jpg" alt="Imagen 2 del Proyecto 4">
+                    <button class="gallery-arrow left">&#10094;</button>
+                    <button class="gallery-arrow right">&#10095;</button>
+                </div>
+                <div class="project-label">---------</div>
+            </article>
+
+            <article class="project-circle">
+                <div class="circle-gallery">
+                    <img src="./img/2.jpg" alt="Imagen 1 del Proyecto 5" class="active">
+                    <img src="./img/3.jpg" alt="Imagen 2 del Proyecto 5">
+                    <img src="./img/1.jpg" alt="Imagen 2 del Proyecto 5">
+                    <button class="gallery-arrow left">&#10094;</button>
+                    <button class="gallery-arrow right">&#10095;</button>
+                </div>
+                <div class="project-label">--------</div>
+            </article>
+        </section>
+    </main>
+
+    <footer>
+        <div id="contact">
+            <h2 class="titulocontact">Contacto</h2>
+            <div class="imagecontact" id="imagecontactlog"></div>
+            <div class="info">
+                <p>📞 Teléfono: <a href="tel:">+57 3162893746</a></p>
+                <p>✉️ Email: <a href="mailto:info@tusitio.com">juancc.cuellar@udla.edu.co</a></p>
+            </div>
+            <div clas="redescontainer">
+                <a href="https://www.instagram.com/juan_cuellart/" target="_blank"
+                    aria-label="Visita nuestro Instagram">
+                    <div class="imageredes" id="imageredesinst"></div>
+                </a>
+            </div>
+        </div>
+        <div id="aboutMe">
+            <div class="footertext">
+                <p>© 2025 Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+
+</body>
+<script>
+    // --- Código para el menú lateral ---
+    const menuBtn = document.getElementById("menu-icon");
+    const navMenu = document.querySelector(".listsections");
+    const closeBtn = document.querySelector(".close-btn");
+
+    menuBtn.addEventListener("click", () => {
+        navMenu.classList.add("active");
+        menuBtn.style.display = "none";
+    });
+
+    closeBtn.addEventListener("click", () => {
+        navMenu.classList.remove("active");
+        menuBtn.style.display = "block";
+    });
+    // --- CÓDIGO PARA LA GALERÍA DE "SOBRE MÍ" ---
+    const sobreMiGallery = document.querySelector('.sobremi-imagen');
+    if (sobreMiGallery) {
+        const sobreMiImages = sobreMiGallery.querySelectorAll('img');
+        const prevBtnSobreMi = sobreMiGallery.querySelector('.sobremi-arrow.left');
+        const nextBtnSobreMi = sobreMiGallery.querySelector('.sobremi-arrow.right');
+        let sobreMiCurrentIndex = 0;
+
+        function showSobreMiImage(index) {
+            sobreMiImages.forEach(img => img.classList.remove('active'));
+            if (sobreMiImages[index]) {
+                sobreMiImages[index].classList.add('active');
+            }
+        }
+
+        nextBtnSobreMi.addEventListener('click', () => {
+            sobreMiCurrentIndex = (sobreMiCurrentIndex + 1) % sobreMiImages.length;
+            showSobreMiImage(sobreMiCurrentIndex);
+        });
+
+        prevBtnSobreMi.addEventListener('click', () => {
+            sobreMiCurrentIndex = (sobreMiCurrentIndex - 1 + sobreMiImages.length) % sobreMiImages.length;
+            showSobreMiImage(sobreMiCurrentIndex);
+        });
+
+        if (sobreMiImages.length > 0) {
+            showSobreMiImage(sobreMiCurrentIndex);
+        }
+    }
+    // --- Código para el slider de intereses personales ---
+    let currentIndex = 0;
+    const slides = document.querySelectorAll("#interesesper .box-news");
+    const totalSlides = slides.length;
+
+    let autoPlayInterval;
+
+    function showSlide(index) {
+        slides.forEach((slide, i) => {
+            slide.classList.remove("active");
+            if (i === index) {
+                slide.classList.add("active");
+            }
+        });
+    }
+
+    function startAutoPlay() {
+        clearInterval(autoPlayInterval);
+        autoPlayInterval = setInterval(nextSlide, 10000);
+    }
+
+    function nextSlide() {
+        currentIndex = (currentIndex + 1) % totalSlides;
+        showSlide(currentIndex);
+        startAutoPlay();
+    }
+
+    function prevSlide() {
+        currentIndex = (currentIndex - 1 + totalSlides) % totalSlides;
+        showSlide(currentIndex);
+        startAutoPlay();
+    }
+
+    document.addEventListener("DOMContentLoaded", () => {
+        showSlide(currentIndex);
+        startAutoPlay();
+    });
+
+    // --- CÓDIGO PARA LAS GALERÍAS CIRCULARES ---
+
+    const projectCircles = document.querySelectorAll('.project-circle');
+
+    projectCircles.forEach(circle => {
+        const images = circle.querySelectorAll('.circle-gallery img');
+        const prevBtn = circle.querySelector('.gallery-arrow.left');
+        const nextBtn = circle.querySelector('.gallery-arrow.right');
+
+        let currentIndex = 0;
+
+        function showImage(index) {
+            images.forEach(img => img.classList.remove('active'));
+            images[index].classList.add('active');
+        }
+
+        nextBtn.addEventListener('click', () => {
+            currentIndex = (currentIndex + 1) % images.length;
+            showImage(currentIndex);
+        });
+
+        prevBtn.addEventListener('click', () => {
+            currentIndex = (currentIndex - 1 + images.length) % images.length;
+            showImage(currentIndex);
+        });
+
+        showImage(currentIndex);
+    });
+</script>
+
+</html>
